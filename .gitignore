@@ -1,0 +1,51 @@
+# =============================================================================
+# Unreal Engine 4 - .gitignore
+# =============================================================================
+# Only the following folders are needed to be committed:
+#   /Config
+#   /Content
+#   /Source (if you have C++ source)
+#   *.uproject
+# =============================================================================
+
+# --- Binaries ---
+Binaries/
+Build/
+
+# --- Intermediate (Generated files, build artifacts) ---
+Intermediate/
+
+# --- DerivedDataCache (Very large, auto-generated) ---
+DerivedDataCache/
+
+# --- Saved (Logs, backups, screenshots, autosaves) ---
+Saved/
+
+# --- Plugins (Uncomment if you want to ignore plugin binaries) ---
+# Plugins/*/Binaries/
+# Plugins/*/Intermediate/
+
+# --- VS / Rider / Xcode project files (auto-generated) ---
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Unreal specific log / crash files ---
+*.log
+*.dmp
+*.mem
+
+# --- Old gitignore txt file ---
+git.gitignore.txt
