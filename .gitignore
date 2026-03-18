@@ -1,51 +1,44 @@
-# =============================================================================
-# Unreal Engine 4 - .gitignore
-# =============================================================================
-# Only the following folders are needed to be committed:
-#   /Config
-#   /Content
-#   /Source (if you have C++ source)
-#   *.uproject
-# =============================================================================
+This is a standard .gitignore template for an Unreal Engine 4 project. It filters out temporary build files, local configuration, and derived data that do not need to be tracked in version control.
 
-# --- Binaries ---
+The .gitignore Content
+Copy and paste the following into a file named .gitignore (make sure there is a dot at the start) in your project's root directory:
+
+Plaintext
+# Unreal Engine 4 / 5 Folders
 Binaries/
 Build/
-
-# --- Intermediate (Generated files, build artifacts) ---
-Intermediate/
-
-# --- DerivedDataCache (Very large, auto-generated) ---
 DerivedDataCache/
-
-# --- Saved (Logs, backups, screenshots, autosaves) ---
+Intermediate/
 Saved/
 
-# --- Plugins (Uncomment if you want to ignore plugin binaries) ---
-# Plugins/*/Binaries/
-# Plugins/*/Intermediate/
+# Project-specific builds
+Builds/
 
-# --- VS / Rider / Xcode project files (auto-generated) ---
+# User-specific configuration (Local)
+Intermediate/ProjectFiles/
+.vscode/
+.vs/
 *.sln
 *.suo
-*.xcodeproj
-*.xcworkspace
-*.opensdf
-*.sdf
-*.VC.db
-*.VC.opendb
-.vs/
-.idea/
+*.user
+*.userosscache
+*.sln.docstates
 
-# --- OS generated files ---
+# Executables and build results
+*.exe
+*.dll
+*.pdb
+*.app
+*.ipa
+
+# Autosave and Backup
+Backup/
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# Python / Scripting (if applicable)
+__pycache__/
+*.pyc
+
+# OS generated files
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# --- Unreal specific log / crash files ---
-*.log
-*.dmp
-*.mem
-
-# --- Old gitignore txt file ---
-git.gitignore.txt
